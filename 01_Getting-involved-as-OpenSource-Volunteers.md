@@ -9,7 +9,7 @@ Task 3: Learn PENCIL, https://pencil.evolus.vn/Downloads.html (Mandatory for fro
 _**PROCESSES**_
 
 1. Learn how to document on Wiki, https://help.github.com/en/enterprise/2.13/user/articles/adding-or-editing-wiki-pages
-This would be useful to document ideas and processes in various stages ofo project in collaraboration with the team.
+This would be useful to document ideas and processes in various stages of project in collaraboration with the team.
 2. Learn how to use issues on GitHub, https://help.github.com/en/enterprise/2.15/user/articles/about-issues
 Any wiki page created by you should be prefixed by with your name.
 3. Regular updation of Time sheets, https://forms.gle/mRjEUHY4aHgzNntz6 (Required for interns interested in getting participation certificate) 
