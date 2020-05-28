@@ -73,3 +73,22 @@ This should be a multi-tenant web based application featured by:
 * Table booking management
 * Bill and payments
 
+# POS for Kirana Shop
+This should be a multi-tenant web based application featured by:
+* User management
+* Customer Management
+* Product Management
+* Order Management
+* Inventory Management
+
+# POS for DryClean shop
+This should be a multi-tenant web based application featured by:
+* User management
+* Customer Management
+* Service Management
+* Order Management
+* Pickup/Delivery Management
+
+
+
+
