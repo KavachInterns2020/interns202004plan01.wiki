@@ -31,7 +31,7 @@ This should be a multi-tenant web based application featured by:
 * Support team Management
 * Task /Sub-task Management
 
-# Rental Management System
+# Rental Management System for Computers, Laptops
 This should be a multi-tenant web based application featured by:
 * User management
 * Product Management
