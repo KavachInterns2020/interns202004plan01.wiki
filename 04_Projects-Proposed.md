@@ -71,4 +71,5 @@ This should be a multi-tenant web based application featured by:
 * Menu Management
 * Order Management
 * Table booking management
+* Bill and payments
 
