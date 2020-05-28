@@ -1,0 +1,40 @@
+# Inventory Management System
+This should be a multi-tenant web based application featured by:
+* User management
+* Product Management
+* Category Management
+* Store Management
+* Stock management
+* Inter store transfer
+
+
+# Task Management System
+This should be a multi-tenant web based application featured by:
+* User management
+* Project Management
+* Task Management
+* Task-Hierarchy  Management
+* Customer Management
+* Timesheet management
+
+# Payroll Management System
+This should be a multi-tenant web based application featured by:
+* Staff management
+* Attendance/Leave Management
+* Salary heads Management
+* Salary Management
+
+# HelpDesk Management System
+This should be a multi-tenant web based application featured by:
+* User management
+* Customer Management
+* Support team Management
+* Task /Sub-task Management
+
+# Rental Management System
+This should be a multi-tenant web based application featured by:
+* User management
+* Product Management
+* Rental Rate Management
+* Contract Management
+* Stock management
