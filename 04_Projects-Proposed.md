@@ -55,3 +55,20 @@ This should be a multi-tenant web based application featured by:
 * Customer Management
 * Policy Management
 * Renewal reminders
+
+# Fast food Order Management
+This should be a multi-tenant web based application featured by:
+* User management
+* Customer Management
+* Menu Management
+* Order Management
+
+
+# Restaurant Order Management
+This should be a multi-tenant web based application featured by:
+* User management
+* Customer Management
+* Menu Management
+* Order Management
+* Table booking management
+
