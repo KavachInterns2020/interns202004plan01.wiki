@@ -1,3 +1,5 @@
+Few project topics proposed are listed below. The Features are not complete and the team members need to do research on updating the features list.
+
 # Inventory Management System
 This should be a multi-tenant web based application featured by:
 * User management
