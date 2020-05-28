@@ -89,6 +89,9 @@ This should be a multi-tenant web based application featured by:
 * Order Management
 * Pickup/Delivery Management
 
-
-
-
+# Clinic Management system for Dentist
+This should be a multi-tenant web based application featured by:
+* User management
+* Patient Management
+* Appointment Management
+* Treatment Management
