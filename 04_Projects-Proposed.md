@@ -38,3 +38,18 @@ This should be a multi-tenant web based application featured by:
 * Rental Rate Management
 * Contract Management
 * Stock management
+
+# Rental Management System for Car Taxi
+This should be a multi-tenant web based application featured by:
+* User management
+* Car Management
+* Rental Rate Management
+* Contract Management
+* Stock management
+
+# Insurance Agent Premium Management
+This should be a multi-tenant web based application featured by:
+* User management
+* Customer Management
+* Policy Management
+* Renewal reminders
