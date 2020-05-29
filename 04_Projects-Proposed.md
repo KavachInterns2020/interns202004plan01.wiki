@@ -111,6 +111,19 @@ This should be a multi-tenant web based application featured by:
 * Product management
 * Invoice management
 
+# Marriage Hall Management System
+This should be a multi-tenant web based application featured by:
+* User Management
+* Customer Management
+* Hall/Rooms Booking
+* Additional requirements
+
+# Hotel Management 
+This should be a multi-tenant web based application featured by:
+* User Management
+* Customer Management
+* Rooms Booking & Management
+
 # Visitor Management System
 
 # Apartment Management System
