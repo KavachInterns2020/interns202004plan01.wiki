@@ -102,3 +102,11 @@ This should be a multi-tenant web based application featured by:
 * Raw material management
 * Menu Management
 * Recipe and ingredient management
+
+# Invoice Management for Carpenters
+This should be a multi-tenant web based application featured by:
+* User Management
+* Customer Management
+* Raw material management
+* Product management
+* Invoice management
