@@ -95,3 +95,10 @@ This should be a multi-tenant web based application featured by:
 * Patient Management
 * Appointment Management
 * Treatment Management
+
+# Kitchen Management System
+This should be a multi-tenant web based application featured by:
+* User Management
+* Raw material management
+* Menu Management
+* Recipe and ingredient management
