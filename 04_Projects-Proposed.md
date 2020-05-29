@@ -110,3 +110,13 @@ This should be a multi-tenant web based application featured by:
 * Raw material management
 * Product management
 * Invoice management
+
+# Visitor Management System
+
+# Apartment Management System
+
+# Hospital Management System
+
+# HRMS
+
+# CRM
