@@ -124,6 +124,21 @@ This should be a multi-tenant web based application featured by:
 * Customer Management
 * Rooms Booking & Management
 
+# School Management System
+* Student Management
+* Fee Management
+* Timetable Management
+* Teacher management
+* Exam Management
+* Homework/assignment
+* Teacher/subject/class allocation
+
+# Udemy clone with additional features
+
+# OLA/Uber clone with additional features
+
+# Zomato Clone with additional features
+
 # Visitor Management System
 
 # Apartment Management System
