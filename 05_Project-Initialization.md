@@ -30,7 +30,36 @@
 ## Initialize the BE 
 - Initialize the BE project with creation of Django Project
 - Include **.gitignore** file at the root of the repository
+- Follow the standards recommended for Django projects
 ## Initialize the FE
 - Initialize the FE project with creation of React,js Project
 - Include **.gitignore** file at the root of the repository
+- Follow the standards recommended for React.js projects
 
+**Ensure that all codes have relevant comments with description**
+**Ensure that all codes have standard HEADER mentioned below**
+## Recommended Header
+
+Copyright 2020 Kavach Networks Pvt Ltd (Community Team)
+
+This program is free software; you can redistribute it and/or
+modify it under the terms of the GNU General Public License
+version 2 as published by the Free Software Foundation.
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+Code Authors:
+- Firstname1 Lastname1
+- Firstname2 Lastname2
+Project contributors:
+- Firstname1 Lastname1
+- Firstname2 Lastname2
+
+- Summary of the Project: The summary
+- Summary of the file
+- Summary of Functions etc used
+
+**_All the above to be in each file as comments_**
