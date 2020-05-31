@@ -97,6 +97,16 @@ This should be a multi-tenant web based application featured by:
 * Appointment Management
 * Treatment Management
 
+# MR (Medical Representative) Management System for Distributors
+This should be a multi-tenant web based application featured by:
+* User management
+* Role management
+* Inventory Management
+* Customer Management
+* Order management
+* Delivery management
+* Payment Management
+
 # Kitchen Management System
 This should be a multi-tenant web based application featured by:
 * User Management
