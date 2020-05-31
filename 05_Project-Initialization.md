@@ -51,14 +51,14 @@ This program is distributed in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
 GNU General Public License for more details.
-Code Authors:
+- _Code Authors_:
 - Firstname1 Lastname1
 - Firstname2 Lastname2
-Project contributors:
+- _Project contributors_:
 - Firstname1 Lastname1
 - Firstname2 Lastname2
 
-- Summary of the Project: The summary
+- Summary of the Project: One or two lines
 - Summary of the file
 - Summary of Functions etc used
 
