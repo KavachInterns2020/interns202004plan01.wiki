@@ -124,6 +124,16 @@ This should be a multi-tenant web based application featured by:
 * Customer Management
 * Rooms Booking & Management
 
+# PG Management System **(Allocated to 2020T0007)** 
+This should be a multi-tenant web based application featured by:
+* User Management
+* Customer Management
+* Bed/Room Booking, availability & Management
+* Payment management
+* Complains management
+* logins for admin as well as residents/customers
+* Food Preference
+
 # School Management System
 * Student Management
 * Fee Management
