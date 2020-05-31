@@ -64,13 +64,14 @@ This should be a multi-tenant web based application featured by:
 * Order Management
 
 
-# Restaurant Order Management
+# Restaurant Order Management **(Allocated to 2020T0004)**
 This should be a multi-tenant web based application featured by:
 * User management
 * Customer Management
 * Menu Management
 * Order Management
 * Table booking management
+* Take away management
 * Bill and payments
 
 # POS for Kirana Shop
