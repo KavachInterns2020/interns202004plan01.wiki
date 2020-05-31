@@ -22,6 +22,8 @@
 - Keep all diagrams of the project in _one_ file only.
 - The Pencil file can be stored in a folder created by the name "docs" in the repository.
 
+## Document the SRS in a Wiki page, with reference to the BE and FE diagrams
+
 - **Plan for a review**
 
 # Initialize the Project
