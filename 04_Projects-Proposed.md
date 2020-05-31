@@ -89,7 +89,7 @@ This should be a multi-tenant web based application featured by:
 * Order Management
 * Pickup/Delivery Management
 
-# Clinic Management system for Dentist
+# Clinic Management system for Dentist/Doctors **(Allocated to 2020T0003)**
 This should be a multi-tenant web based application featured by:
 * User management
 * Patient Management
