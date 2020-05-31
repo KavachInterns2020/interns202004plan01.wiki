@@ -19,7 +19,7 @@ This should be a multi-tenant web based application featured by:
 * Customer Management
 * Timesheet management
 
-# Payroll Management System
+# Payroll Management System (Allocated to 2020T0001)
 This should be a multi-tenant web based application featured by:
 * Staff management
 * Attendance/Leave Management
