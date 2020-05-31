@@ -2,7 +2,7 @@
 ## Features
 - Think of a good name for the project
 - Create a Project by the name in the Team page, eg: ProjectName
-- Create **three** Repositories for Docs, BE and FE in the Team page. eg: ProjectName_BE and ProjectName_FE
+- Create **three** Repositories for Docs, BE and FE in the Team page. eg: ProjectName_Docs, ProjectName_BE and ProjectName_FE
 - Start researching the internet for similar project and dcument all the findings in Wiki pages
 - While recording findings in the Wiki,  do not forget to mention the sites/URLs referred (source of info)
 - **Plan for a review**
