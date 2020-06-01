@@ -1,4 +1,4 @@
-Team formation for members who have filled up the form <https://forms.gle/NEsr5P8xxLNg9per6>
+Team formation for members who have filled up the form <https://forms.gle/NEsr5P8xxLNg9per6> **_only_** after **_completing_** the __orientation__ as well as **_review_**
 |Team | Member| Batch | Role |
 |----|----|----|----|
 2020T0001 | Anant Kumar Pandey | 2020B01 | FrontEnd
