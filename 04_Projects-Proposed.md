@@ -41,7 +41,7 @@ This should be a multi-tenant web based application featured by:
 * Contract Management
 * Stock management
 
-# Rental Management System for Car Taxi
+# Rental Management System for Car Taxi (Allocated to 2020T0006)
 This should be a multi-tenant web based application featured by:
 * User management
 * Car Management
