@@ -49,7 +49,7 @@ This should be a multi-tenant web based application featured by:
 * Contract Management
 * Stock management
 
-# Insurance Agent Premium Management
+# Insurance Agent Premium Management (Allocated to 2020T0005)
 This should be a multi-tenant web based application featured by:
 * User management
 * Customer Management
