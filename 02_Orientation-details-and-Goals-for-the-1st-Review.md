@@ -25,4 +25,4 @@ _**Goals for the 1st Review:**_
 - Ability to document the requirement
 - Ability to use StarUML to correctly depict the requirement using relevant UML diagrams and explain the same in Wiki
 - Ability to use Pencil, for FrontEnd, to visualize the Front End and explain the same in Wiki
-- Create an issue for review with links to all work done and share the same for review
+- Create an issue at <https://github.com/KavachNetworks/interns202004plan01/issues> for review with links to all work done and share the same for review
