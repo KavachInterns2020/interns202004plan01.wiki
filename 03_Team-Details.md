@@ -28,31 +28,3 @@ Team formation for members who have filled up the form <https://forms.gle/NEsr5P
 2020T0007 | Debashis Priyadarshi Mahanty | 2020B02 | FrontEnd
 2020T0007 | Akshay Anand | 2020B02 | FrontEnd
 2020T0007 | Vishnu S Reddy | 2020B02 | BackEnd
-2020T0008 | Himanshu Verma | 2020B02 | FrontEnd
-2020T0008 | Nagesh Shukla | 2020B02 | BackEnd
-2020T0008 | Varshitha M S | 2020B03 | BackEnd
-2020T0008 | Bhavana k | 2020B03 | FrontEnd
-2020T0009 | Poornashree K A | 2020B03 | BackEnd
-2020T0009 | Radhika Kumari | 2020B04 | FrontEnd
-2020T0009 | SHIVA KANT SHARMA | 2020B04 | BackEnd
-2020T0009 | SHOURYA MISHRA | 2020B04 | FrontEnd
-2020T0010 | Sourav G | 2020B03 | BackEnd
-2020T0010 | Nandan Kumar R | 2020B03 | FrontEnd
-2020T0010 | SHRIESHA SHRIDHAR NASIK | 2020B03 | FrontEnd
-2020T0010 | Shreyas Kulkarni | 2020B03 | BackEnd
-2020T0011 | Shubham Tiwari | 2020B03 | BackEnd
-2020T0011 | Yashaswini P D  | 2020B03 | FrontEnd
-2020T0011 | Swamy M S | 2020B03 | FrontEnd
-2020T0011 | Rahul KP | 2020B03 | FrontEnd
-2020T0012 | MUKUND N ACHARYA | 2020B03 | BackEnd
-2020T0012 | Girish D S | 2020B03 | FrontEnd
-2020T0012 | M Venkateshwar Reddy | 2020B03 | BackEnd
-2020T0012 | Govinda H S | 2020B03 | FrontEnd
-2020T0013 | Divya shree R | 2020B03 | BackEnd
-2020T0013 | Prathima Bhat M | 2020B03 | BackEnd
-2020T0013 | SHIVAKUMAR M SHETTY | 2020B03 | FrontEnd
-2020T0013 | Manohar C | 2020B03 | FrontEnd
-2020T0014 | Nikitha M S | 2020B03 | BackEnd
-2020T0014 | Manjunath B | 2020B04 | FrontEnd
-2020T0014 | Prashanth Patgar | 2020B04 | BackEnd
-2020T0014 | Meghana M | 2020B04 | FrontEnd
