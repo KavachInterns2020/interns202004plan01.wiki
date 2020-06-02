@@ -71,3 +71,7 @@ Team formation for members who have filled up the form <https://forms.gle/NEsr5P
 2020T0018 | Mayur Hebbar T M | 2020B04 | FrontEnd
 2020T0018 | Afra Asad | 2020B03 | BackEnd
 2020T0018 | Darshan Y | 2020B03 | BackEnd
+2020T0019 | Upanishath U | 2020B04 | FrontEnd
+2020T0019 | Shivamurtayya Hiremath | 2020B04 | FrontEnd
+2020T0019 | Meghana N R | 2020B03 | BackEnd
+2020T0019 | Kiran P | 2020B03 | BackEnd
