@@ -64,3 +64,6 @@ Team formation for members who have filled up the form <https://forms.gle/NEsr5P
 2020T0016 | Vignesh M | 2020B03 | FrontEnd
 2020T0016 | Swetha S V | 2020B04 | BackEnd
 2020T0016 | Rajkumar R | 2020B03 | BackEnd
+2020T0017 | Srinidhi M | 2020B03 | FrontEnd
+2020T0017 | Bhavanai S | 2020B04 | FrontEnd
+2020T0017 | Shashank Singh | 2020B04 | BackEnd
