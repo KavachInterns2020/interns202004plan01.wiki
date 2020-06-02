@@ -75,3 +75,6 @@ Team formation for members who have filled up the form <https://forms.gle/NEsr5P
 2020T0019 | Shivamurtayya Hiremath | 2020B04 | FrontEnd
 2020T0019 | Meghana N R | 2020B03 | BackEnd
 2020T0019 | Kiran P | 2020B03 | BackEnd
+2020T0020 | Aditya Nagendra Kumar | 2020B04 | BackEnd
+2020T0020 | B S Shrikara | 2020B04 | FrontEnd
+2020T0020 | Suja | 2020B04 | FrontEnd
