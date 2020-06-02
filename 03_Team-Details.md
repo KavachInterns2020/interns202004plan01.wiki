@@ -68,6 +68,6 @@ Team formation for members who have filled up the form <https://forms.gle/NEsr5P
 2020T0017 | Bhavanai S | 2020B04 | FrontEnd
 2020T0017 | Shashank Singh | 2020B04 | BackEnd
 2020T0018 | Neha Zafar | 2020B04 | FrontEnd
-2020T0018 | Mayur Hebbar T M | 2020B04 | Front End
+2020T0018 | Mayur Hebbar T M | 2020B04 | FrontEnd
 2020T0018 | Afra Asad | 2020B03 | BackEnd
 2020T0018 | Darshan Y | 2020B03 | BackEnd
