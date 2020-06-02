@@ -40,18 +40,18 @@ Team formation for members who have filled up the form <https://forms.gle/NEsr5P
 2020T0010 | Nandan Kumar R | 2020B03 | FrontEnd
 2020T0010 | SHRIESHA SHRIDHAR NASIK | 2020B03 | FrontEnd
 2020T0010 | Shreyas Kulkarni | 2020B03 | BackEnd
-2020T0011 | Shubham Tiwari | 2020B03 | BackEnd
-2020T0011 | Yashaswini P D  | 2020B03 | FrontEnd
+2020T0011 | Mukund N Acharya | 2020B03 | BackEnd
 2020T0011 | Rahul KP | 2020B03 | FrontEnd
 2020T0011 | M Venkateshwar Reddy | 2020B03 | BackEnd
-2020T0012 | Divya shree R | 2020B03 | BackEnd
-2020T0012 | MUKUND N ACHARYA | 2020B03 | BackEnd
+2020T0011 | Manjunath B | 2020B04 | BackEnd
+2020T0012 | Shubham Tiwari | 2020B03 | BackEnd
+2020T0012 | Divya Shree R | 2020B03 | BackEnd
 2020T0012 | Girish D S | 2020B03 | FrontEnd
-2020T0012 | Govinda H S | 2020B03 | FrontEnd
+2020T0012 | Yashashwini P D | 2020B03 | FrontEnd
 2020T0013 | Prathima Bhat M | 2020B03 | BackEnd
 2020T0013 | SHIVAKUMAR M SHETTY | 2020B03 | FrontEnd
 2020T0013 | Manohar C | 2020B03 | FrontEnd
 2020T0013 | Prashanth Patgar | 2020B04 | BackEnd
 2020T0014 | Nikitha M S | 2020B03 | BackEnd
 2020T0014 | Swamy M S | 2020B03 | FrontEnd
-2020T0014 | Manjunath B | 2020B04 | FrontEnd
+2020T0014 | Govinda H S | 2020B04 | FrontEnd
