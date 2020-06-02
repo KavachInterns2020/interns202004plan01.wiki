@@ -60,6 +60,3 @@ Team formation for members who have filled up the form <https://forms.gle/NEsr5P
 
 
 
-2020T0016 | Prajwal S | 2020B03 | FrontEnd
-2020T0016 | Vignesh M | 2020B03 | FrontEnd
-2020T0016 | Swetha S V |
