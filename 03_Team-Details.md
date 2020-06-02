@@ -43,7 +43,7 @@ Team formation for members who have filled up the form <https://forms.gle/NEsr5P
 2020T0011 | Mukund N Acharya | 2020B03 | BackEnd
 2020T0011 | Rahul KP | 2020B03 | FrontEnd
 2020T0011 | M Venkateshwar Reddy | 2020B03 | BackEnd
-2020T0011 | Manjunath B | 2020B04 | BackEnd
+2020T0011 | Manjunath B | 2020B04 | FrontEnd
 2020T0012 | Shubham Tiwari | 2020B03 | BackEnd
 2020T0012 | Divya Shree R | 2020B03 | BackEnd
 2020T0012 | Girish D S | 2020B03 | FrontEnd
@@ -56,3 +56,10 @@ Team formation for members who have filled up the form <https://forms.gle/NEsr5P
 2020T0014 | Swamy M S | 2020B03 | FrontEnd
 2020T0014 | Govinda H S | 2020B04 | FrontEnd
 2020T0014 | Meghana M | 2020B04 | BackEnd
+2020T0015 |
+
+
+
+2020T0016 | Prajwal S | 2020B03 | FrontEnd
+2020T0016 | Vignesh M | 2020B03 | FrontEnd
+2020T0016 | Swetha S V |
