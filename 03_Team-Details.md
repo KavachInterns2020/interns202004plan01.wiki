@@ -53,11 +53,11 @@ Team formation for members who have filled up the form <https://forms.gle/NEsr5P
 2020T0013 | Manohar C | 2020B03 | FrontEnd
 2020T0013 | Prashanth Patgar | 2020B04 | BackEnd
 2020T0014 | Nikitha M S | 2020B03 | BackEnd
-2020T0014 | Swamy M S | 2020B03 | FrontEnd
-2020T0014 | Govinda H S | 2020B04 | FrontEnd
+2020T0014 | Srishail M J | 2020B04 | FrontEnd
+2020T0014 | Nikhil Kumar  | 2020B04 | FrontEnd
 2020T0014 | Meghana M | 2020B04 | BackEnd
-2020T0015 | Nikhil Kumar  | 2020B04 | FrontEnd
-2020T0015 | Srishail M J | 2020B04 | FrontEnd
+2020T0015 | Govinda H S | 2020B04 | FrontEnd 
+2020T0015 | Swamy M S | 2020B03 | FrontEnd
 2020T0015 | Rituraj | 2020B03 | BackEnd
 2020T0015 | Naveen Kumar V | 2020B04 | BackEnd
 2020T0016 | Prajwal S | 2020B03 | FrontEnd
