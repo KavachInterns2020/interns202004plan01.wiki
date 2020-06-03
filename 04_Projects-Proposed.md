@@ -33,7 +33,7 @@ This should be a multi-tenant web based application featured by:
 * Support team Management
 * Task /Sub-task Management
 
-# Rental Management System for Computers, Laptops
+# Rental Management System for Computers, Laptops **(Allocated to 2020T0009)**
 This should be a multi-tenant web based application featured by:
 * User management
 * Product Management
@@ -97,7 +97,7 @@ This should be a multi-tenant web based application featured by:
 * Appointment Management
 * Treatment Management
 
-# MR (Medical Representative) Management System for Distributors
+# MR (Medical Representative) Management System for Distributors **(Allocated to 2020T0021)**
 This should be a multi-tenant web based application featured by:
 * User management
 * Role management
@@ -134,6 +134,17 @@ This should be a multi-tenant web based application featured by:
 * User Management
 * Customer Management
 * Rooms Booking & Management
+
+# Caterer Management System **(Allocated to 2020T0022)**
+This should be a multi-tenant web based application featured by:
+* User Management
+* Customer Management
+* Menu Management
+* Recipe Management
+* Ingredient Management
+* Inventory Management
+* Order Management
+* Account Management
 
 # PG Management System **(Allocated to 2020T0007)** 
 This should be a multi-tenant web based application featured by:
