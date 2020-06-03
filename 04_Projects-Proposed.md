@@ -74,7 +74,7 @@ This should be a multi-tenant web based application featured by:
 * Take away management
 * Bill and payments
 
-# POS for Kirana Shop
+# POS for Kirana Shop **(Allocated to 2020T0012)**
 This should be a multi-tenant web based application featured by:
 * User management
 * Customer Management
