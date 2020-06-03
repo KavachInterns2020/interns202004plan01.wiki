@@ -129,7 +129,7 @@ This should be a multi-tenant web based application featured by:
 * Hall/Rooms Booking
 * Additional requirements
 
-# Hotel Management 
+# Hotel and Restaurant Management **(Allocated to 2020T0011)**
 This should be a multi-tenant web based application featured by:
 * User Management
 * Customer Management
