@@ -156,7 +156,7 @@ This should be a multi-tenant web based application featured by:
 * logins for admin as well as residents/customers
 * Food Preference
 
-# School Management System
+# School Management System **(Allocated to 2020T0014)** 
 * Student Management
 * Fee Management
 * Timetable Management
