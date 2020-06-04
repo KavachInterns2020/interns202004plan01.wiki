@@ -56,12 +56,13 @@ This should be a multi-tenant web based application featured by:
 * Policy Management
 * Renewal reminders
 
-# Fast food Order Management
+# Fast food Order Management (Allocated to 2020T0010)
 This should be a multi-tenant web based application featured by:
 * User management
 * Customer Management
 * Menu Management
 * Order Management
+* Data Analytics
 
 
 # Restaurant Order Management **(Allocated to 2020T0004)**
