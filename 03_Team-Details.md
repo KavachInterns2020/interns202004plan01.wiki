@@ -20,7 +20,7 @@ Team | Member | Batch | Role | Project Status
 2020T0005 | Ishwar Shinde | 2020B01 | BackEnd | Allocated
 2020T0005 | Ritesh Kumar | 2020B01 | FrontEnd | Allocated
 2020T0005 | K.Nagarjuna | 2020B01 | FrontEnd | Allocated
-2020T0005 | Subhadeep chakraborty | 2020B02 | FrontEnd-> placed in BE | Allocated
+2020T0005 | Subhadeep chakraborty | 2020B02 | FE -> BE | Allocated
 2020T0006 | Himanshu Jain | 2020B01 | BackEnd | Allocated
 2020T0006 | Chandna Singh | 2020B02 | FrontEnd | Allocated
 2020T0006 | Apurva Kumar | 2020B02 | FrontEnd | Allocated
