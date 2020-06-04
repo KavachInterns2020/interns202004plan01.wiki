@@ -82,7 +82,7 @@ This should be a multi-tenant web based application featured by:
 * Order Management
 * Inventory Management
 
-# POS for DryClean shop
+# POS for DryClean shop **(Allocated to 2020T0013)**
 This should be a multi-tenant web based application featured by:
 * User management
 * Customer Management
