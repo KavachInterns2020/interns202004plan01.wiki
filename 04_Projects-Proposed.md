@@ -122,7 +122,7 @@ This should be a multi-tenant web based application featured by:
 * Product management
 * Invoice management
 
-# Marriage Hall Management System
+# Marriage Hall Management System **(Allocated to 2020T0008)**
 This should be a multi-tenant web based application featured by:
 * User Management
 * Customer Management
