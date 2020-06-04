@@ -85,3 +85,6 @@ Team formation for members who have filled up the form <https://forms.gle/NEsr5P
 2020T0022 | Sathwick H Kashyap | 2020B03 | BackEnd
 2020T0022 | Balu R | 2020B03 | FrontEnd
 2020T0022 | Yashwanth H K | 2020B03 | BackEnd
+2020T0023 | Siddhant | 2020B03 | BackEnd
+2020T0023 | Shaik Ayeesha | 2020B04 | FrontEnd
+2020T0023 | Ravi Bhaskar | 2020B04 | FrontEnd
