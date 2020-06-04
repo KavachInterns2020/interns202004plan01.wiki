@@ -166,6 +166,17 @@ This should be a multi-tenant web based application featured by:
 * Homework/assignment
 * Teacher/subject/class allocation
 
+# Tuition Management System **(Allocated to 2020T0019)** 
+* Tutor Management
+* Student Management
+* Enrollment Management
+* Fee Management
+* Timetable Management
+* Teacher management
+* Exam Management
+* Homework/assignment
+* Teacher/subject/class allocation
+
 # Udemy clone with additional features
 
 # OLA/Uber clone with additional features
