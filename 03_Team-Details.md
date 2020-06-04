@@ -94,3 +94,9 @@ Team formation for members who have filled up the form <https://forms.gle/NEsr5P
 2020T0025 | Naman Grover | 2020B03 | BackEnd
 2020T0025 | Nishant Ranjan | 2020B04 | FrontEnd
 2020T0025 | Ekta Sharma | 2020B04 | FrontEnd
+2020T0026 | Syed Amir | 2020B04 | FrontEnd
+2020T0026 | Adarsh Hebbar Y S | 2020B04 | FrontEnd
+2020T0026 | Chinmay Ganapati Hegde | 2020B03 | BackEnd
+2020T0027 | Dhanush R S | 2020B03 | BackEnd
+2020T0027 | SB Amreen Saba | 2020B04 | FrontEnd
+2020T0027 | Omkar Potadar | 2020B04 | FrontEnd
