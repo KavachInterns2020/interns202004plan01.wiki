@@ -91,3 +91,6 @@ Team formation for members who have filled up the form <https://forms.gle/NEsr5P
 2020T0024 | Sanchari Saha | 2020B04 | FrontEnd 
 2020T0024 | Prajwal B S | 2020B04 | FrontEnd 
 2020T0024 | Shashidhar B Nagareddy | 2020B03 | BackEnd
+2020T0025 | Naman Grover | 2020B03 | BackEnd
+2020T0025 | Nishant Ranjan | 2020B04 | FrontEnd
+2020T0025 | Ekta Sharma | 2020B04 | FrontEnd
