@@ -36,10 +36,10 @@ Team | Member | Batch | Role | Project Status
 2020T0009 | Radhika Kumari | 2020B04 | FrontEnd | Allocated
 2020T0009 | SHIVA KANT SHARMA | 2020B04 | BackEnd | Allocated
 2020T0009 | SHOURYA MISHRA | 2020B04 | FrontEnd | Allocated
-2020T0010 | Sourav G | 2020B03 | BackEnd | n/a
-2020T0010 | Nandan Kumar R | 2020B03 | FrontEnd | n/a
-2020T0010 | SHRIESHA SHRIDHAR NASIK | 2020B03 | FrontEnd | n/a
-2020T0010 | Shreyas Kulkarni | 2020B03 | BackEnd | n/a
+2020T0010 | Sourav G | 2020B03 | BackEnd | Allocated
+2020T0010 | Nandan Kumar R | 2020B03 | FrontEnd | Allocated
+2020T0010 | SHRIESHA SHRIDHAR NASIK | 2020B03 | FrontEnd | Allocated
+2020T0010 | Shreyas Kulkarni | 2020B03 | BackEnd | Allocated
 2020T0011 | Mukund N Acharya | 2020B03 | BackEnd | Allocated
 2020T0011 | Rahul KP | 2020B03 | FrontEnd | Allocated
 2020T0011 | M Venkateshwar Reddy | 2020B03 | BackEnd | Allocated
