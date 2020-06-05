@@ -56,10 +56,10 @@ Team | Member | Batch | Role | Project Status
 2020T0014 | Srishail M J | 2020B04 | FrontEnd | Allocated
 2020T0014 | Nikhil Kumar | 2020B04 | FrontEnd | Allocated
 2020T0014 | Meghana M | 2020B04 | BackEnd | Allocated
-2020T0015 | Govinda H S | 2020B04 | FrontEnd | n/a
-2020T0015 | Swamy M S | 2020B03 | FrontEnd | n/a
-2020T0015 | Rituraj | 2020B03 | BackEnd | n/a
-2020T0015 | Naveen Kumar V | 2020B04 | BackEnd | n/a
+2020T0015 | Govinda H S | 2020B04 | FrontEnd | Allocated
+2020T0015 | Swamy M S | 2020B03 | FrontEnd | Allocated
+2020T0015 | Rituraj | 2020B03 | BackEnd | Allocated
+2020T0015 | Naveen Kumar V | 2020B04 | BackEnd | Allocated
 2020T0016 | Prajwal S | 2020B03 | FrontEnd | n/a
 2020T0016 | Vignesh M | 2020B03 | FrontEnd | n/a
 2020T0016 | Swetha S V | 2020B04 | BackEnd | n/a
@@ -88,9 +88,9 @@ Team | Member | Batch | Role | Project Status
 2020T0023 | Siddhant | 2020B03 | BackEnd | n/a
 2020T0023 | Shaik Ayeesha | 2020B04 | FrontEnd | n/a
 2020T0023 | Ravi Bhaskar | 2020B04 | FrontEnd | n/a
-2020T0024 | Sanchari Saha | 2020B04 | FrontEnd | n/a
-2020T0024 | Prajwal B S | 2020B04 | FrontEnd | n/a
-2020T0024 | Shashidhar B Nagareddy | 2020B03 | BackEnd | n/a
+2020T0024 | Sanchari Saha | 2020B04 | FrontEnd | Discussing
+2020T0024 | Prajwal B S | 2020B04 | FrontEnd | Discussing
+2020T0024 | Shashidhar B Nagareddy | 2020B03 | BackEnd |Discussing
 2020T0025 | Naman Grover | 2020B03 | BackEnd | n/a
 2020T0025 | Nishant Ranjan | 2020B04 | FrontEnd | n/a
 2020T0025 | Ekta Sharma | 2020B04 | FrontEnd | n/a
