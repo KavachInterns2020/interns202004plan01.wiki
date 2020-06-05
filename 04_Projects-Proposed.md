@@ -184,6 +184,8 @@ This should be a multi-tenant web based application featured by:
 
 # Online Business Intelligence, Reporting and Analytics 
 
+# Supply Chain Management
+
 # Udemy clone with additional features
 
 # OLA/Uber clone with additional features
