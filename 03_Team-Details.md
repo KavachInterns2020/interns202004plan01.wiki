@@ -68,6 +68,7 @@ Team | Member | Batch | Role | Project Status
 2020T0017 | Bhavanai S | 2020B04 | FrontEnd | n/a
 2020T0017 | Shashank Singh | 2020B04 | BackEnd | n/a
 2020T0017 | Aditya Nagendra Kumar | 2020B04 | BackEnd | n/a
+2020T0017 | Prajwal P | 2020B03 | FrontEnd | n/a
 2020T0018 | Neha Zafar | 2020B04 | FrontEnd | n/a
 2020T0018 | Mayur Hebbar T M | 2020B04 | FrontEnd | n/a
 2020T0018 | Afra Asad | 2020B03 | BackEnd | n/a
