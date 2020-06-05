@@ -177,6 +177,9 @@ This should be a multi-tenant web based application featured by:
 * Homework/assignment
 * Teacher/subject/class allocation
 
+# Pharmacy POS and Customer reward management, similar to Medplus, Apollo Pharmacy chains.
+* Platform for all small pharmacies to come together for better customer management compared to big chains
+
 # Business Accounts Management System
 
 # Udemy clone with additional features
