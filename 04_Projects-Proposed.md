@@ -187,7 +187,7 @@ This should be a multi-tenant web based application featured by:
 
 # Apartment Management System
 
-# Hospital Management System
+# Hospital Management System **(Allocated to 2020T0015)** 
 
 # HRMS
 
