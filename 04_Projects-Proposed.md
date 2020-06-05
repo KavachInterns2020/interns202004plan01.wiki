@@ -177,6 +177,8 @@ This should be a multi-tenant web based application featured by:
 * Homework/assignment
 * Teacher/subject/class allocation
 
+# Business Accounts Management System
+
 # Udemy clone with additional features
 
 # OLA/Uber clone with additional features
