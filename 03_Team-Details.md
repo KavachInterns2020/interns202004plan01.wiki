@@ -60,10 +60,10 @@ Team | Member | Batch | Role | Project Status
 2020T0015 | Swamy M S | 2020B03 | FrontEnd | Allocated
 2020T0015 | Rituraj | 2020B03 | BackEnd | Allocated
 2020T0015 | Naveen Kumar V | 2020B04 | BackEnd | Allocated
-2020T0016 | Prajwal S | 2020B03 | FrontEnd | n/a
-2020T0016 | Vignesh M | 2020B03 | FrontEnd | n/a
-2020T0016 | Swetha S V | 2020B04 | BackEnd | n/a
-2020T0016 | Rajkumar R | 2020B03 | BackEnd | n/a
+2020T0016 | Prajwal S | 2020B03 | FrontEnd | Allocated
+2020T0016 | Vignesh M | 2020B03 | FrontEnd | Allocated
+2020T0016 | Swetha S V | 2020B04 | BackEnd | Allocated
+2020T0016 | Rajkumar R | 2020B03 | BackEnd | Allocated
 2020T0017 | Srinidhi M | 2020B03 | FrontEnd | n/a
 2020T0017 | Bhavanai S | 2020B04 | FrontEnd | n/a
 2020T0017 | Shashank Singh | 2020B04 | BackEnd | n/a
