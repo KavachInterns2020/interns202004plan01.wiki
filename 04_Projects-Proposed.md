@@ -185,7 +185,7 @@ This should be a multi-tenant web based application featured by:
 
 # Visitor Management System
 
-# Apartment Management System
+# Apartment Management System **(Allocated to 2020T0024)**
 
 # Hospital Management System **(Allocated to 2020T0015)** 
 
