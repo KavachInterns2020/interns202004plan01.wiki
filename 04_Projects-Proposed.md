@@ -191,6 +191,8 @@ This should be a multi-tenant web based application featured by:
 
 # Workflow Management System
 
+# Custom SMTP server
+
 # Udemy clone with additional features
 
 # OLA/Uber clone with additional features
