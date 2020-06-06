@@ -177,11 +177,10 @@ This should be a multi-tenant web based application featured by:
 * Homework/assignment
 * Teacher/subject/class allocation
 
-# Pharmacy POS and Customer reward management, similar to Medplus, Apollo Pharmacy chains.
-* Platform for all small pharmacies to come together for better customer management compared to big chains
-
-# Inventory Exchange for Kirana
+# Inventory Exchange for Kirana **(Allocated to 2020T0025)** 
 * Platform for small shops to borrow/lend or buy/sell from each other to fulfill customer requirement
+* Pharmacy POS and Customer reward management, similar to Medplus, Apollo Pharmacy chains.
+* Platform for all small pharmacies to come together for better customer management compared to big chains
 
 # Business Accounts Management System
 
