@@ -190,6 +190,8 @@ This should be a multi-tenant web based application featured by:
 
 # Workflow Management System **(Allocated to 2020T0020)** 
 
+# E-learning Management System **(Allocated to 2020T0002)** 
+
 # Custom SMTP server
 
 # Udemy clone with additional features
