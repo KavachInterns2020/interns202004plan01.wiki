@@ -98,6 +98,6 @@ Team | Member | Batch | Role | Project Status
 2020T0026 | Syed Amir | 2020B04 | FrontEnd | n/a
 2020T0026 | Adarsh Hebbar Y S | 2020B04 | FrontEnd | n/a
 2020T0026 | Chinmay Ganapati Hegde | 2020B03 | BackEnd | n/a
-2020T0027 | Dhanush R S | 2020B03 | BackEnd | n/a
-2020T0027 | SB Amreen Saba | 2020B04 | FrontEnd | n/a
-2020T0027 | Omkar Potadar | 2020B04 | FrontEnd | n/a
+2020T0027 | Dhanush R S | 2020B03 | BackEnd | Allocated
+2020T0027 | SB Amreen Saba | 2020B04 | FrontEnd | Allocated
+2020T0027 | Omkar Potadar | 2020B04 | FrontEnd | Allocated
