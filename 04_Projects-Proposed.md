@@ -188,7 +188,7 @@ This should be a multi-tenant web based application featured by:
 
 # Supply Chain Management
 
-# Workflow Management System
+# Workflow Management System **(Allocated to 2020T0020)** 
 
 # Custom SMTP server
 
