@@ -5,10 +5,10 @@ Team | Member | Batch | Role | Project Status
 2020T0001 | Akash Kunwar | 2020B01 | FrontEnd | Allocated
 2020T0001 | Sulabh Raj | 2020B01 | BackEnd | Allocated
 2020T0001 | Himanshu Mishra | 2020B01 | BackEnd | Allocated
-2020T0002 | Kumar Swayam | 2020B01 | FrontEnd | n/a
-2020T0002 | Sudeep Shukla | 2020B01 | FrontEnd | n/a
-2020T0002 | Maitri | 2020B01 | BackEnd | n/a
-2020T0002 | Suvan Chakraborty | 2020B01 | BackEnd | n/a
+2020T0002 | Kumar Swayam | 2020B01 | FrontEnd | Allocated
+2020T0002 | Sudeep Shukla | 2020B01 | FrontEnd | Allocated
+2020T0002 | Maitri | 2020B01 | BackEnd | Allocated
+2020T0002 | Suvan Chakraborty | 2020B01 | BackEnd | Allocated
 2020T0003 | Sayan Roy | 2020B01 | FrontEnd | Allocated
 2020T0003 | Snigdharani Dash | 2020B01 | FrontEnd | Allocated
 2020T0003 | Hanan Jasiya | 2020B01 | BackEnd | Allocated
