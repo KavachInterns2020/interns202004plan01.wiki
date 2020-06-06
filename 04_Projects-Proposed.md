@@ -182,6 +182,8 @@ This should be a multi-tenant web based application featured by:
 * Pharmacy POS and Customer reward management, similar to Medplus, Apollo Pharmacy chains.
 * Platform for all small pharmacies to come together for better customer management compared to big chains
 
+# Local Doctor's appointment portal for patients **(Allocated to 2020T0017)** 
+
 # Business Accounts Management System
 
 # Online Business Intelligence, Reporting and Analytics 
