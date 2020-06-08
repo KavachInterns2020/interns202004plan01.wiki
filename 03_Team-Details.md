@@ -103,3 +103,8 @@ Team | Member | Batch | Role | Project Status
 2020T0027 | Dhanush R S | 2020B03 | BackEnd | Allocated
 2020T0027 | SB Amreen Saba | 2020B04 | FrontEnd | Allocated
 2020T0027 | Omkar Potadar | 2020B04 | FrontEnd | Allocated
+2020T0028 | Vaibhav Diwan | 2020B01 | BackEnd | n/a
+2020T0028 | Harish D H | 2020B03 | FrontEnd | n/a
+2020T0028 | Punith B | 2020B03 | FrontEnd | n/a
+2020T0028 | Rohit Rangrao Halake | 2020B04 | FrontEnd | n/a
+2020T0028 | Rakesh | 2020B05 | BackEnd| n/a
