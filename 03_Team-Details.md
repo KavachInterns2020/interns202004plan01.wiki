@@ -92,6 +92,7 @@ Team | Member | Batch | Role | Project Status
 2020T0024 | Sanchari Saha | 2020B04 | FrontEnd | Allocated
 2020T0024 | Prajwal B S | 2020B04 | FrontEnd | Allocated
 2020T0024 | Shashidhar B Nagareddy | 2020B03 | BackEnd |Allocated
+2020T0024 | Shashank C B | 2020B03 | BackEnd |Allocated
 2020T0025 | Naman Grover | 2020B03 | BackEnd | Allocated
 2020T0025 | Nishant Ranjan | 2020B04 | FrontEnd | Allocated
 2020T0025 | Ekta Sharma | 2020B04 | FrontEnd | Allocated
