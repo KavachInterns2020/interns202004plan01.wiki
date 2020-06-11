@@ -50,7 +50,7 @@ Team | Member | Batch | Role | Project Status
 2020T0012 | Yashashwini P D | 2020B03 | FrontEnd | Allocated
 2020T0013 | Prathima Bhat M | 2020B03 | BackEnd | Allocated
 2020T0013 | SHIVAKUMAR M SHETTY | 2020B03 | FrontEnd | Allocated
-2020T0013 | Manohar C | 2020B03 | FrontEnd | Allocated
+2020T0013 | Sandeep S | 2020B05 | FrontEnd | Allocated
 2020T0013 | Prashanth Patgar | 2020B04 | BackEnd | Allocated
 2020T0014 | Nikitha M S | 2020B03 | BackEnd | Allocated
 2020T0014 | Srishail M J | 2020B04 | FrontEnd | Allocated
