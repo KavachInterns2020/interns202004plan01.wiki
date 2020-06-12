@@ -202,7 +202,7 @@ This should be a multi-tenant web based application featured by:
 
 # Zomato Clone with additional features
 
-# Visitor Management System
+# Visitor Management System **(Allocated to 2020T0028)** 
 
 # Apartment Management System **(Allocated to 2020T0024)**
 
