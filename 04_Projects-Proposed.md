@@ -184,6 +184,8 @@ This should be a multi-tenant web based application featured by:
 
 # Local Doctor's appointment portal for patients **(Allocated to 2020T0017)** 
 
+# Talent xChange **(Allocated to 2020T0026)** 
+
 # Business Accounts Management System
 
 # Online Business Intelligence, Reporting and Analytics 
