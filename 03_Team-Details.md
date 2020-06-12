@@ -28,10 +28,10 @@ Team | Member | Batch | Role | Project Status
 2020T0007 | Debashis Priyadarshi Mahanty | 2020B02 | FrontEnd | Allocated
 2020T0007 | Akshay Anand | 2020B02 | FrontEnd | Allocated
 2020T0007 | Vishnu S Reddy | 2020B02 | BackEnd | Allocated
-2020T0008 | Himanshu Verma | 2020B02 | FrontEnd | n/a
-2020T0008 | Varshitha M S | 2020B03 | BackEnd | n/a
-2020T0008 | Poornashree K A | 2020B03 | BackEnd | n/a
-2020T0008 | Bhavana k | 2020B03 | FrontEnd | n/a
+2020T0008 | Himanshu Verma | 2020B02 | FrontEnd | Allocated
+2020T0008 | Varshitha M S | 2020B03 | BackEnd | Allocated
+2020T0008 | Poornashree K A | 2020B03 | BackEnd | Allocated
+2020T0008 | Bhavana k | 2020B03 | FrontEnd | Allocated
 2020T0009 | Nagesh Shukla | 2020B02 | BackEnd | Allocated
 2020T0009 | Radhika Kumari | 2020B04 | FrontEnd | Allocated
 2020T0009 | SHIVA KANT SHARMA | 2020B04 | BackEnd | Allocated
