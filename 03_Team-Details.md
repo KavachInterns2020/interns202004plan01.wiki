@@ -86,10 +86,10 @@ Team | Member | Batch | Role | Project Status
 2020T0022 | Sathwick H Kashyap | 2020B03 | BackEnd | Allocated
 2020T0022 | Balu R | 2020B03 | FrontEnd | Allocated
 2020T0022 | Yashwanth H K | 2020B03 | BackEnd | Allocated
-2020T0023 | Siddhant | 2020B03 | BackEnd | n/a
-2020T0023 | Sangeeta Rana | 2020B04 | FrontEnd | n/a
-2020T0023 | Ravi Bhaskar | 2020B04 | FrontEnd | n/a
-2020T0023 | Ketan Sahu | 2020B03 | BackEnd | n/a
+2020T0023 | Siddhant | 2020B03 | BackEnd | Allocated
+2020T0023 | Sangeeta Rana | 2020B04 | FrontEnd | Allocated
+2020T0023 | Ravi Bhaskar | 2020B04 | FrontEnd | Allocated
+2020T0023 | Ketan Sahu | 2020B03 | BackEnd | Allocated
 2020T0024 | Sanchari Saha | 2020B04 | FrontEnd | Allocated
 2020T0024 | Prajwal B S | 2020B04 | FrontEnd | Allocated
 2020T0024 | Shashidhar B Nagareddy | 2020B03 | BackEnd |Allocated
