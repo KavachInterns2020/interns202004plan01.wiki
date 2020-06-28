@@ -177,10 +177,12 @@ This should be a multi-tenant web based application featured by:
 * Homework/assignment
 * Teacher/subject/class allocation
 
-# Inventory Exchange for Kirana **(Allocated to 2020T0025)** 
+# Inventory Exchange for Kirana 
 * Platform for small shops to borrow/lend or buy/sell from each other to fulfill customer requirement
-* Pharmacy POS and Customer reward management, similar to Medplus, Apollo Pharmacy chains.
 * Platform for all small pharmacies to come together for better customer management compared to big chains
+
+# Reward management for Kirana Customer **(Allocated to 2020T0025)** 
+* Pharmacy POS and Customer reward management, similar to Medplus, Apollo Pharmacy chains.
 
 # Local Doctor's appointment portal for patients **(Allocated to 2020T0017)** 
 
