@@ -36,6 +36,8 @@ This should be a multi-tenant web based application featured by:
 
 # Lead Management System
 
+# Contract Management System
+
 # HelpDesk Management System **(Allocated to 2020T0018)**
 This should be a multi-tenant web based application featured by:
 * User management
