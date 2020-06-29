@@ -30,6 +30,8 @@ This should be a multi-tenant web based application featured by:
 
 # Enterprise Recruitment System
 
+# Enterprise Appraisal System
+
 # HelpDesk Management System **(Allocated to 2020T0018)**
 This should be a multi-tenant web based application featured by:
 * User management
