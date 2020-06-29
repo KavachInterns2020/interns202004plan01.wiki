@@ -34,6 +34,8 @@ This should be a multi-tenant web based application featured by:
 
 # Enterprise Invoice Management System
 
+# Lead Management System
+
 # HelpDesk Management System **(Allocated to 2020T0018)**
 This should be a multi-tenant web based application featured by:
 * User management
